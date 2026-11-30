@@ -1,0 +1,44 @@
+{
+  "fsdp": {
+    "loss_max_abs_diff": 4.76837158203125e-07,
+    "params_compared": 39,
+    "params_in_reference": 39,
+    "param_max_abs_diff": 3.0882656574249268e-06,
+    "param_worst": "layers.1.mlp.w2.weight"
+  },
+  "hsdp": {
+    "loss_max_abs_diff": 4.76837158203125e-07,
+    "params_compared": 39,
+    "params_in_reference": 39,
+    "param_max_abs_diff": 3.0882656574249268e-06,
+    "param_worst": "layers.1.mlp.w2.weight"
+  },
+  "tp": {
+    "loss_max_abs_diff": 0.0,
+    "params_compared": 39,
+    "params_in_reference": 39,
+    "param_max_abs_diff": 8.367002010345459e-06,
+    "param_worst": "layers.2.attn.wk.weight"
+  },
+  "tpsp": {
+    "loss_max_abs_diff": 0.0,
+    "params_compared": 39,
+    "params_in_reference": 39,
+    "param_max_abs_diff": 8.367002010345459e-06,
+    "param_worst": "layers.2.attn.wk.weight"
+  },
+  "pp": {
+    "loss_max_abs_diff": 1.430511474609375e-06,
+    "params_compared": 39,
+    "params_in_reference": 39,
+    "param_max_abs_diff": 0.0001653730869293213,
+    "param_worst": "layers.3.mlp.w2.weight"
+  },
+  "pp3d": {
+    "loss_max_abs_diff": 1.430511474609375e-06,
+    "params_compared": 39,
+    "params_in_reference": 39,
+    "param_max_abs_diff": 0.00016365572810173035,
+    "param_worst": "layers.3.mlp.w2.weight"
+  }
+}
